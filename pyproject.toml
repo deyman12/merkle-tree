@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "merkle-tree"
+name = "merkle-tree-toolkit"
 version = "1.0.0"
 description = "Generic Merkle trees: root, inclusion proofs, verification. Offline, standard library only."
 readme = "README.md"
